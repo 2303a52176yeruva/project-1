@@ -1,0 +1,181 @@
+🌐 AI WEBSITE GENERATION PROMPT
+
+Project Name: Indian Bike Advisor – 3D Interactive Recommendation Platform
+
+CORE VISION
+
+Design and develop a premium, smooth, cinematic 3D website that helps users find the perfect Indian motorcycle for them.
+The website must combine intelligent recommendation logic with immersive 3D visuals, scroll-based animations, and a colorful minimalist aesthetic.
+
+The site should feel alive, futuristic, and emotionally engaging, similar to high-end automotive product websites.
+
+🎥 3D IMAGE SCROLL REVEAL (MANDATORY FEATURE)
+Behavior Description
+
+Implement a 3D image scroll reveal system throughout the website:
+
+Motorcycle images and 3D models exist in 3D space
+
+At first, they are:
+
+Slightly hidden
+
+Positioned deep on the Z-axis
+
+Scaled down
+
+Lightly rotated
+
+Low opacity
+
+On Scroll
+
+As the user scrolls:
+
+Images move forward along the Z-axis
+
+Rotate smoothly into a neutral, natural position
+
+Scale up to full size
+
+Fade in from 0% to 100% opacity
+
+Lighting intensity increases gradually
+
+Subtle parallax depth is applied
+
+End State
+
+Image is fully visible
+
+Appears to be floating in space
+
+Perfectly centered and sharp
+
+Motion ends smoothly with easing (no sudden stops)
+
+This reveal must:
+
+Be scroll-synchronized
+
+Use cinematic easing curves
+
+Feel buttery smooth (60fps)
+
+Design & Visual Language
+
+Style: Colorful minimalism
+
+Theme: Futuristic automotive
+
+Background: Dark, gradient-based
+
+Accents: Neon blue, saffron orange, soft purple
+
+Lighting: Soft glow, ambient reflections
+
+No clutter, no sharp edges
+
+Hero Section (3D Scroll Reveal Applied)
+
+Fullscreen layout
+
+A motorcycle image / 3D model revealed via scroll
+
+The bike slowly emerges from depth as user scrolls
+
+Floating headline text:
+
+“Find the Perfect Indian Bike for You”
+
+CTA button with magnetic hover effect
+
+Interactive Bike Selection Flow
+
+Each section uses 3D scroll reveal animations:
+
+Sitting Posture Selection
+
+Upright / Sport / Cruiser / Adventure
+
+Each posture icon:
+
+Reveals via 3D scroll animation
+
+Slight depth movement and rotation
+
+Soft glow on selection
+
+Engine CC Selection
+
+Horizontal slider
+
+CC cards emerge from depth on scroll
+
+Smooth number animations
+
+Budget Selector
+
+Scroll-revealed price range
+
+Ex-showroom price emphasis
+
+Real-time visual feedback
+
+AI Bike Recommendation Output
+
+Final reveal is cinematic:
+
+Screen darkens slightly
+
+Top 3 recommended bikes appear
+
+Each bike card reveals using 3D scroll animation
+
+Each card includes:
+
+Bike name
+
+Engine CC
+
+Sitting posture
+
+Ex-showroom price (India)
+
+Reason why it suits the user
+
+Detailed Bike View
+
+Fullscreen 3D experience
+
+Scroll-based camera movement
+
+Bike model rotates gently on scroll
+
+Stats panels fade and slide in from depth
+
+Performance Requirements
+
+WebGL / Three.js based
+
+GSAP / scroll-linked animations
+
+Optimized assets
+
+Smooth scrolling (Lenis / equivalent)
+
+Mobile responsive with simplified 3D
+
+User Emotion Goal
+
+The user should feel:
+
+Understood
+
+Confident
+
+Excited
+
+Impressed by the smooth 3D experience
+
+This website should feel like a personal bike consultant wrapped in a cinematic 3D product showcase.
